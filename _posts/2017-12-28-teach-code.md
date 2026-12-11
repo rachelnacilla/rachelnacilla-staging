@@ -2,7 +2,7 @@
 layout: post
 title: Why I teach the next generation how to code
 date: 2017-12-28 15:00:00
-description: Teaching the next generation how to code
+description: Every Tuesday afternoon, after school, I teach tomorrow’s future engineers how to code. This is why.
 tags: volunteering, code-the-gong
 categories: volunteering
 ---
